@@ -39,7 +39,8 @@ The command returned the following results:
 - PingSucceeded: False
 - TcpTestSucceeded: False
 - Connection Status: Failed
-The TCP connection to port 23 was unsuccessful , inbound blocking rule was enabled
+The TCP connection to port 23 was unsuccessful
+
 This demonstrated the expected blocking behaviour during the test
 
 ## 4. Removing the Firewall Rule
