@@ -6,7 +6,7 @@
 Before creating the rule, I checked the Windows Firewall status using PowerShell
 
 Command used: 
-Get-NetFirewallProfile | Format-Table Name, Enabled
+     Get-NetFirewallProfile | Format-Table Name, Enabled
 
 The output showed that all three firewall profiles were enabled
 - Domain: True
@@ -43,7 +43,7 @@ The TCP connection to port 23 was unsuccessful , inbound blocking rule was enabl
 This demonstrated the expected blocking behaviour during the test
 
 ## 4. Removing the Firewall Rule
-After completing the test, I removed the temporary inbound rule through Windows Defender Firewall with Advanced Security
+After completing the test, I removed the temporary inbound rule
 
 I verified its removal using PowerShell:
 
