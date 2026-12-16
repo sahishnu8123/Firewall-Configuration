@@ -39,7 +39,7 @@ The command returned the following results:
 - PingSucceeded: False
 - TcpTestSucceeded: False
 - Connection Status: Failed
-The TCP connection to port 23 was unsuccessful while the inbound blocking rule was enabled
+The TCP connection to port 23 was unsuccessful , inbound blocking rule was enabled
 This demonstrated the expected blocking behaviour during the test
 
 ## 4. Removing the Firewall Rule
@@ -50,7 +50,7 @@ I verified its removal using PowerShell:
 Get-NetFirewallRule -DisplayName "Block Telnet Port 23" -ErrorAction SilentlyContinue
 
 No output was returned, confirming that the rule had been removed
-I checked the firewall profiles again and confirmed that Domain, Private and Public profiles remained enabled
+
 
 
 
